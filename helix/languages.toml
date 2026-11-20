@@ -2,6 +2,10 @@
 name = "python"
 formatter = { command = "ruff", args = ["format", "--line-length", "88", "-"] }
 auto-format = true
+language-servers = ["pylsp"]
+
+[language-server.pylsp]
+command = "pylsp"
 
 [[language]]
 name = "go"
@@ -68,5 +72,4 @@ auto-format = true
 [[language]]
 name = "rust"
 formatter = { command = "rustfmt" }
-language-servers = ["rust-analyzer"]
 auto-format = true
