@@ -30,3 +30,12 @@ Add dictionaries > Sources > Files > Add > Select Path $HOME/.config/goldendict/
 ## github.com/Jitendex/Jitendex
 
 - jinendex
+
+## github.com/latin-dict
+
+- github.com/latin-dict/Lewis1890
+- github.com/latin-dict/Blatt1997
+
+# mdx.mdict.org
+
+- mdx.mdict.org/按词典语种来分类/拉丁语_古希腊语/
