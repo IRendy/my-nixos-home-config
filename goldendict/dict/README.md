@@ -10,8 +10,8 @@ Add dictionaries > Sources > Files > Add > Select Path $HOME/.config/goldendict/
 - stardict-21shijishuangyukejicidian-2.4.2
 - stardict-cdict-gb-2.4.2
 - stardict-dictd-jargon-2.4.2
-- stardict-dictd_www.dict.org_foldoc-2.4.2
-- stardict-dictd_www.dict.org_wn-2.4.2
+- stardict-dictd\_www.dict.org_foldoc-2.4.2
+- stardict-dictd\_www.dict.org_wn-2.4.2
 - stardict-kdic-ec-11w-2.4.2
 - stardict-langdao-ce-gb-2.4.2
 - stardict-langdao-ce-gb-2.4.2
@@ -38,4 +38,4 @@ Add dictionaries > Sources > Files > Add > Select Path $HOME/.config/goldendict/
 
 ## mdx.mdict.org
 
-- mdx.mdict.org/按词典语种来分类/拉丁语_古希腊语/
+- mdx.mdict.org/按词典语种来分类/拉丁语\_古希腊语/
